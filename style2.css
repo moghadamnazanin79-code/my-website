@@ -1,0 +1,27 @@
+  span {
+     display: inline-block; 
+     margin: 20px;
+     padding: 20px;
+     border: dashed 5px blueviolet;
+}
+div {
+     display: inline; 
+     border: 5px solid crimson;
+    margin: 5px;
+    padding: 5px;
+}
+
+a[href='https://thenetninja.co.uk']{
+    background-color: deeppink;
+    text-decoration: none;
+    color: aliceblue;
+    font-weight: bolder;
+    text-transform: capitalize;
+}
+ 
+a[href$='.com']{
+    border: solid 2px yellow
+}
+
+
+

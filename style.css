@@ -1,0 +1,32 @@
+h1 {
+    color: aqua;
+    background-color: azure;
+    font-size: 20px;
+    text-decoration: underline;
+    font-family: Arial;
+    text-align: center;
+}
+
+p  {
+    color: darkslategray;
+    text-align: center;
+    line-height: 30px;
+    letter-spacing: 2px;
+    column-count: 3;
+    column-gap: 1;
+}
+
+ul {
+    /* border-width: 1px;
+    border-style: solid;
+    border-color: blue; */
+    /* border: 4px solid blue */
+    border-bottom:  4px dotted blue;
+    border-left: 8px dashed rgb(153, 117, 165);
+}
+
+li {
+    list-style-type: square;
+    text-shadow: 1px 1px rgb(175, 89, 187);
+
+}
